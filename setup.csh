@@ -26,4 +26,6 @@ else
   setenv JYPATH "${JYPATH}:${DIR}/target/*"
 endif
 
-
+unsetenv SCONSFLAGS
+unsetenv SCONS_BM
+unsetenv SCONS_BM_VERSION

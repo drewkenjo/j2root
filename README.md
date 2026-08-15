@@ -5,14 +5,17 @@
 ```
 git clone git@github.com:drewkenjo/j2root.git
 cd j2root
-mvn package
-scons build/native
-scons
 ```
 4. Set environment variables:
   * `source setup.sh` in bash
   * `source setup.csh` in csh
-5. `run-groovy root.groovy`
+5. Compile `j2root` project:
+```
+mvn package
+scons build/native
+scons
+```
+6. `run-groovy root.groovy`
 
 # Wiki
 https://github.com/drewkenjo/j2root/wiki
